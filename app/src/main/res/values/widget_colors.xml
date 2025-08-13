@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget text colors -->
+    <color name="widget_text_color">#FFFFFF</color>
+    <color name="widget_text_color_secondary">#B3FFFFFF</color>
+
+    <!-- Widget background colors -->
+    <color name="widget_background">#33000000</color>
+    <color name="widget_background_pressed">#4D000000</color>
+</resources>
