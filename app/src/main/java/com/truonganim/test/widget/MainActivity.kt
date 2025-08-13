@@ -1,16 +1,18 @@
 package com.truonganim.test.widget
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.tooling.preview.Preview
+import com.truonganim.test.widget.base.CustomWidgetRegistry
+import com.truonganim.test.widget.simple.DigitalClockWidget
+import com.truonganim.test.widget.ui.home.HomeScreen
 import com.truonganim.test.widget.ui.theme.TestWidgetTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,29 +21,26 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             TestWidgetTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+                HomeScreen(
+                    modifier = Modifier.fillMaxSize(),
+                    onWidgetClick = { widget ->
+                        // Handle widget click - show toast for now
+                        Toast.makeText(
+                            this@MainActivity,
+                            "Clicked: ${widget.widgetInfo.name}",
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                )
             }
         }
     }
 }
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
 @Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
+fun HomeScreenPreview() {
     TestWidgetTheme {
-        Greeting("Android")
+        HomeScreen()
     }
 }

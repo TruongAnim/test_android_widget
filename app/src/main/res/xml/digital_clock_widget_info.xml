@@ -8,4 +8,4 @@
     android:previewLayout="@layout/digital_clock_widget"
     android:resizeMode="horizontal|vertical"
     android:widgetCategory="home_screen"
-    android:widgetFeatures="reconfigurable|hide_from_picker|configuration_optional" />
+    android:widgetFeatures="reconfigurable|configuration_optional" />
