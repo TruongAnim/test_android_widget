@@ -18,7 +18,7 @@ class DigitalClockWidget : BaseCustomWidget() {
         id = "digital_clock",
         name = "Digital Clock",
         description = "Simple digital clock with current time and date",
-        category = WidgetCategory.CLOCK,
+        category = WidgetCategory.DIGITAL_CLOCK,
         iconResId = R.drawable.dummy_widget_icon,
         previewImageResId = R.drawable.dummy_widget_icon, // You can create a proper preview image
         spanX = 2,

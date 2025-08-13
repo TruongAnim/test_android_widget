@@ -10,7 +10,8 @@ enum class WidgetCategory(
     val displayName: String,
     val iconResId: Int,
 ) {
-    CLOCK("clock", "Clock", R.drawable.dummy_widget_icon),
+    DIGITAL_CLOCK("digital_clock", "Digital Clock", R.drawable.dummy_widget_icon),
+    ANALOG_CLOCK("analog_clock", "Analog Clock", R.drawable.dummy_widget_icon),
     WEATHER("weather", "Weather", R.drawable.dummy_widget_icon),
     SYSTEM("system", "System Info", R.drawable.dummy_widget_icon),
     MEDIA("media", "Media", R.drawable.dummy_widget_icon),

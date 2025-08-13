@@ -6,6 +6,7 @@ import com.truonganim.test.widget.base.CustomWidgetRegistry
 import com.truonganim.test.widget.base.ICustomWidget
 import com.truonganim.test.widget.categories.WidgetCategory
 import com.truonganim.test.widget.categories.WidgetCategoryManager
+import com.truonganim.test.widget.simple.AnalogClockWidget
 import com.truonganim.test.widget.simple.DigitalClockWidget
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -39,7 +40,8 @@ class HomeViewModel : ViewModel() {
             
             // Register all widgets here
             CustomWidgetRegistry.registerWidget(DigitalClockWidget())
-            
+            CustomWidgetRegistry.registerWidget(AnalogClockWidget())
+
             // Add more widgets as they are created
             // CustomWidgetRegistry.registerWidget(WeatherWidget())
             // CustomWidgetRegistry.registerWidget(SystemInfoWidget())
