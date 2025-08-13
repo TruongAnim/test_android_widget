@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Modern minute hand - rounded white line, longer -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,60 L62,60 L62,18 Q62,15 60,15 Q58,15 58,18 Z"/>
+</vector>

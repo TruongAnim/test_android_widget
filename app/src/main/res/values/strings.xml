@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Test Widget</string>
+
+    <!-- Widget descriptions -->
+    <string name="classic_analog_clock_description">Traditional analog clock with white background and black hands</string>
+    <string name="modern_analog_clock_description">Modern analog clock with gradient background and white hands</string>
+    <string name="minimal_analog_clock_description">Clean minimal analog clock with thin lines</string>
 </resources>

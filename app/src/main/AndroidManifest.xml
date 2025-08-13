@@ -34,6 +34,48 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/digital_clock_widget_info" />
         </receiver>
+
+        <!-- Classic Analog Clock Widget -->
+        <receiver
+            android:name="com.truonganim.test.widget.simple.ClassicAnalogClockWidget"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/classic_analog_clock_widget_info" />
+        </receiver>
+
+        <!-- Modern Analog Clock Widget -->
+        <receiver
+            android:name="com.truonganim.test.widget.simple.ModernAnalogClockWidget"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/modern_analog_clock_widget_info" />
+        </receiver>
+
+        <!-- Minimal Analog Clock Widget -->
+        <receiver
+            android:name="com.truonganim.test.widget.simple.MinimalAnalogClockWidget"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/minimal_analog_clock_widget_info" />
+        </receiver>
+
+        <!-- Service for updating analog clocks -->
+        <service
+            android:name="com.truonganim.test.widget.service.AnalogClockUpdateService"
+            android:enabled="true"
+            android:exported="false" />
     </application>
 
 </manifest>

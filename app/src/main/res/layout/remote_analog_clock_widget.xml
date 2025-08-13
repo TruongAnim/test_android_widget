@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <!-- Background -->
+    <ImageView
+        android:id="@+id/clock_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:scaleType="fitCenter"
+        android:contentDescription="Clock background" />
+
+    <!-- Hour hand -->
+    <ImageView
+        android:id="@+id/hour_hand"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:scaleType="center"
+        android:contentDescription="Hour hand" />
+
+    <!-- Minute hand -->
+    <ImageView
+        android:id="@+id/minute_hand"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:scaleType="center"
+        android:contentDescription="Minute hand" />
+
+    <!-- Second hand -->
+    <ImageView
+        android:id="@+id/second_hand"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:scaleType="center"
+        android:contentDescription="Second hand" />
+
+    <!-- Center dot (optional) -->
+    <ImageView
+        android:id="@+id/center_dot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:scaleType="center"
+        android:visibility="gone"
+        android:contentDescription="Center dot" />
+
+</FrameLayout>
